@@ -1,0 +1,43 @@
+body {
+  background-color: #b12625;
+  color: #f2e2e5;
+  margin: 20px;
+  font-family: acumin-pro, "Acumin Pro", "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+}
+
+#about {
+  text-align: end;
+}
+#about a {
+  color: #f2e2e5;
+  text-decoration: none;
+  font-size: 20px;
+}
+#aboutSection {
+  font-size: 40px;
+  margin: 50px 50px;
+}
+#stopwatch {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-size: 50px;
+  margin-top: 70px;
+  /* align-items: center; */
+}
+
+#time {
+  font-size: 70px;
+}
+button {
+  color: inherit;
+  font-size: 30px;
+  background-color: #fbdb68;
+  border: none;
+  padding: 20px;
+  width: 5em;
+  border-radius: 60px;
+  margin-top: 50px;
+  box-shadow: #851c1b 0px 0px 0px 8px;
+}
